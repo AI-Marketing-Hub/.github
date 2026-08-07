@@ -32,7 +32,6 @@
 
 <p align="center">
   <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/Join-AI%20Marketing%20Hub%20Pro-6ECD4C?style=for-the-badge&logoColor=white" alt="Join AI Marketing Hub Pro" /></a>
-  <img src="https://img.shields.io/github/followers/AI-Marketing-Hub?label=Org%20Followers&style=for-the-badge&color=blue" alt="AI Marketing Hub organization followers" />
   <img src="https://img.shields.io/github/stars/AgriciDaniel?label=Stars%20on%20the%20open%20versions&style=for-the-badge&color=yellow" alt="Total stars across the public open-source versions" />
 </p>
 
@@ -54,10 +53,10 @@ Everything below is MIT licensed and public. Install from inside Claude Code (1.
 
 | Skill | What it does | Stars |
 |:------|:-------------|:-----:|
-| **[claude-seo](https://github.com/AgriciDaniel/claude-seo)** | 25 sub-skills and 18 specialist agents: technical SEO, E-E-A-T, Schema.org, GEO/AEO, local, e-commerce, international | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-seo) |
-| **[claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** | Compounding wiki vault, 15 skills, multi-writer safe, LYT/PARA/Zettelkasten modes | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-obsidian?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-obsidian) |
-| **[claude-ads](https://github.com/AgriciDaniel/claude-ads)** | Source-grounded audits across 12 ad platforms, deterministic scoring, capability-gated account changes | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-ads?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-ads) |
-| **[claude-blog](https://github.com/AgriciDaniel/claude-blog)** | 30 sub-skills and a 5-gate delivery contract, dual-optimized for Google rankings and AI citations | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-blog) |
+| <a href="https://github.com/AgriciDaniel/claude-seo"><img src="./assets/covers/claude-seo.webp" width="250" alt="Claude SEO cover: a command palette over a dark panel beside a globe" /></a><br>**[claude-seo](https://github.com/AgriciDaniel/claude-seo)** | 25 sub-skills and 18 specialist agents: technical SEO, E-E-A-T, Schema.org, GEO/AEO, local, e-commerce, international | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-seo) |
+| <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="./assets/covers/claude-obsidian.webp" width="250" alt="Claude Obsidian cover: an astronaut and a crystal on a pale landscape" /></a><br>**[claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** | Compounding wiki vault, 15 skills, multi-writer safe, LYT/PARA/Zettelkasten modes | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-obsidian?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-obsidian) |
+| <a href="https://github.com/AgriciDaniel/claude-ads"><img src="./assets/covers/claude-ads.webp" width="250" alt="Claude Ads cover: the paid-ads operating system beside a command palette" /></a><br>**[claude-ads](https://github.com/AgriciDaniel/claude-ads)** | Source-grounded audits across 12 ad platforms, deterministic scoring, capability-gated account changes | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-ads?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-ads) |
+| <a href="https://github.com/AgriciDaniel/claude-blog"><img src="./assets/covers/claude-blog.webp" width="250" alt="Claude Blog cover: stacked editor cards showing a blog scoring panel" /></a><br>**[claude-blog](https://github.com/AgriciDaniel/claude-blog)** | 30 sub-skills and a 5-gate delivery contract, dual-optimized for Google rankings and AI citations | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-blog) |
 
 ```text
 /plugin marketplace add AgriciDaniel/claude-seo
@@ -78,36 +77,37 @@ Source-cited vaults, every claim dated and traceable. Built to be read by you an
 
 | Repository | What is in it |
 |:-----------|:--------------|
-| `marketing-brain` | 6-step DataForSEO pipeline into a strategy vault, ending in a full plan |
-| `local-seo-brain` | 59 chapters and 37 prompts for ranking local businesses, with a freshness layer |
-| `ads-brain` | Paid-media operating system, source-available template |
-| `email-marketing` | Deliverability, lifecycle flows, reconciled benchmarks, 20 business-type playbooks, 349 dated sources |
-| `social-hub` | Ranking across YouTube, TikTok, Instagram, LinkedIn, X, Pinterest, Reddit, with a monthly freshness loop |
-| `sales-brain` | Evidence-gated selling and per-vertical playbooks |
-| `cybersecurity-brain` | Securing web pages, products, SaaS, and hosting. Defensive and advisory only |
-| `walt` | Video production brain: tool-agnostic craft, a creator style profile, a performance loop |
-| `website-brain` | Turns any site into a generation-ready brain via Firecrawl, with brand tokens and a quality review |
-| `generative-ai` | The whole GoogleCloudPlatform/generative-ai repo as 686 interlinked, source-cited pages |
-| `Brainstein` | The generator the brains above are built with: YAML spec in, complete brain repo out |
+| <img src="./assets/covers/marketing-brain.webp" width="250" alt="Marketing Brain cover: a Google mark linked into a node graph" /><br>`marketing-brain` | 6-step DataForSEO pipeline into a strategy vault, ending in a full plan |
+| <img src="./assets/covers/local-seo-brain.webp" width="250" alt="Local SEO Brain cover: a brain-shaped map linking a storefront pin" /><br>`local-seo-brain` | 59 chapters and 37 prompts for ranking local businesses, with a freshness layer |
+| <img src="./assets/covers/ads-brain.webp" width="250" alt="Ads Brain cover: a radial node graph over platform logos" /><br>`ads-brain` | Paid-media operating system, source-available template |
+| <img src="./assets/covers/email-marketing.webp" width="250" alt="Email marketing cover: an inbox speech bubble and an open-rate card" /><br>`email-marketing` | Deliverability, lifecycle flows, reconciled benchmarks, 20 business-type playbooks, 349 dated sources |
+| <img src="./assets/covers/social-hub.webp" width="250" alt="Social Media Hub cover: platform logos radiating from a panel" /><br>`social-hub` | Ranking across YouTube, TikTok, Instagram, LinkedIn, X, Pinterest, Reddit, with a monthly freshness loop |
+| <img src="./assets/covers/sales-brain.webp" width="250" alt="Sales Brain cover: an evidence-gated knowledge base feeding booked revenue" /><br>`sales-brain` | Evidence-gated selling and per-vertical playbooks |
+| <img src="./assets/covers/cybersecurity-brain.webp" width="250" alt="Cybersecurity Brain cover: a line-drawn brain behind a padlock shield" /><br>`cybersecurity-brain` | Securing web pages, products, SaaS, and hosting. Defensive and advisory only |
+| <img src="./assets/covers/walt.webp" width="250" alt="Walt cover: camera and clapperboard line art under a rising arrow" /><br>`walt` | Video production brain: tool-agnostic craft, a creator style profile, a performance loop |
+| <img src="./assets/covers/website-brain.webp" width="250" alt="Website Brain cover: a site turning into a linked Obsidian graph" /><br>`website-brain` | Turns any site into a generation-ready brain via Firecrawl, with brand tokens and a quality review |
+| <img src="./assets/covers/generative-ai.webp" width="250" alt="Generative AI cover: prompt nodes fanning into text, image, code and video" /><br>`generative-ai` | The whole GoogleCloudPlatform/generative-ai repo as 686 interlinked, source-cited pages |
+| <img src="./assets/covers/Brainstein.webp" width="250" alt="Brainstein cover: a figure at a workbench beside a lattice of cubes" /><br>`Brainstein` | The generator the brains above are built with: YAML spec in, complete brain repo out |
 
 ### Claude Code skill suites
 
 | Repository | What is in it |
 |:-----------|:--------------|
-| `aimarketinghublibrary` | Routes a marketing goal to one workflow. 17 workflows, 576 prompts, 56 routes, a 783-note vault |
-| `product-page-kit` | Product page creation, optimization, and auditing |
-| `claude-seo` · `claude-ads` · `claude-blog` · `claude-obsidian` | Member mirrors of the open-source suites, where release work happens first |
+| <img src="./assets/covers/aimarketinghublibrary.webp" width="250" alt="AI Marketing Hub Library cover: a dense multicoloured point cloud" /><br>`aimarketinghublibrary` | Routes a marketing goal to one workflow. 17 workflows, 576 prompts, 56 routes, a 783-note vault |
+| <img src="./assets/covers/product-page-kit.webp" width="250" alt="Product Page Kit cover: layered product page mockups" /><br>`product-page-kit` | Product page creation, optimization, and auditing |
+| **`claude-seo`** · **`claude-ads`** · **`claude-blog`** · **`claude-obsidian`** | Member mirrors of the four suites above, where release work happens first. Same covers. |
 
 ### Apps and tooling
 
 | Repository | What is in it |
 |:-----------|:--------------|
-| `seo-os` | Local-first SEO agency OS. A 3D office where AI specialists run audits, on your machine with your keys |
-| `aimh-scheduler` | Desktop scheduling cockpit: 160-template catalog, persistent firing engine, run output viewer |
-| `enrichard` | Local lead research: sourcing, website reviews, outreach drafts |
-| `marketing-os` | Localhost universal marketing app |
-| `swiping-image-gen` | Swipe-to-train on-brand image generation |
-| `member-workflows` · `org-ops` | The workflow library and the org's own governance kit |
+| <img src="./assets/covers/seo-os.webp" width="250" alt="SEO OS cover: a 3D office with a glowing brain chandelier" /><br>`seo-os` | Local-first SEO agency OS. A 3D office where AI specialists run audits, on your machine with your keys |
+| <img src="./assets/covers/aimh-scheduler.webp" width="250" alt="AIMH Scheduler cover: a dark scheduling cockpit with a run list" /><br>`aimh-scheduler` | Desktop scheduling cockpit: 160-template catalog, persistent firing engine, run output viewer |
+| <img src="./assets/covers/enrichard.webp" width="250" alt="Enrichard cover: a local lead research pipeline across four steps" /><br>`enrichard` | Local lead research: sourcing, website reviews, outreach drafts |
+| <img src="./assets/covers/marketing-os.webp" width="250" alt="Marketing OS cover: a dark chat workspace with a model picker" /><br>`marketing-os` | Localhost universal marketing app |
+| <img src="./assets/covers/swiping-image-gen.webp" width="250" alt="Swiping Image Gen" /><br>`swiping-image-gen` | Swipe-to-train on-brand image generation |
+| <img src="./assets/covers/member-workflows.webp" width="250" alt="Member Workflows" /><br>`member-workflows` | The Pro workflow library |
+| <img src="./assets/covers/org-ops.webp" width="250" alt="Org Ops" /><br>`org-ops` | The organization's own governance and setup kit |
 
 ---
 
