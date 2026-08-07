@@ -105,9 +105,6 @@ Source-cited vaults, every claim dated and traceable. Built to be read by you an
 | <img src="./assets/covers/aimh-scheduler.webp" width="250" alt="AIMH Scheduler cover: a dark scheduling cockpit with a run list" /><br>`aimh-scheduler` | Desktop scheduling cockpit: 160-template catalog, persistent firing engine, run output viewer |
 | <img src="./assets/covers/enrichard.webp" width="250" alt="Enrichard cover: a local lead research pipeline across four steps" /><br>`enrichard` | Local lead research: sourcing, website reviews, outreach drafts |
 | <img src="./assets/covers/marketing-os.webp" width="250" alt="Marketing OS cover: a dark chat workspace with a model picker" /><br>`marketing-os` | Localhost universal marketing app |
-| <img src="./assets/covers/swiping-image-gen.webp" width="250" alt="Swiping Image Gen" /><br>`swiping-image-gen` | Swipe-to-train on-brand image generation |
-| <img src="./assets/covers/member-workflows.webp" width="250" alt="Member Workflows" /><br>`member-workflows` | The Pro workflow library |
-| <img src="./assets/covers/org-ops.webp" width="250" alt="Org Ops" /><br>`org-ops` | The organization's own governance and setup kit |
 
 ---
 
