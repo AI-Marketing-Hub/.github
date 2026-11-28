@@ -14,10 +14,10 @@
 
   <br />
 
-  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/Get_Home_in_Pro_Hub-FFD84D?style=for-the-badge" alt="Get Home in AI Marketing Hub Pro" /></a>
-  <a href="https://github.com/AgriciDaniel"><img src="https://img.shields.io/github/stars/AgriciDaniel?label=Open-Source%20Stars&style=for-the-badge&color=FFD700" alt="AgriciDaniel Open-Source GitHub Stars" /></a>
-  <img src="https://img.shields.io/badge/Pro%20Builders-280%2B-3B7CF5?style=for-the-badge" alt="280+ AI Marketing Hub Pro Builders" />
-  <a href="https://www.youtube.com/@AgriciDaniel"><img src="https://img.shields.io/badge/YouTube-@AgriciDaniel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Daniel Agrici YouTube channel @AgriciDaniel" /></a>
+  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/Get_Home_in_Pro_Hub-FFD84D?style=for-the-badge" width="178" height="28" alt="Get Home in AI Marketing Hub Pro" /></a>
+  <a href="https://github.com/AgriciDaniel"><img src="https://img.shields.io/github/stars/AgriciDaniel?label=Open-Source%20Stars&style=for-the-badge&color=FFD700" width="205" height="28" alt="AgriciDaniel Open-Source GitHub Stars" /></a>
+  <img src="https://img.shields.io/badge/Pro%20Builders-280%2B-3B7CF5?style=for-the-badge" width="174" height="28" alt="280+ AI Marketing Hub Pro Builders" />
+  <a href="https://www.youtube.com/@AgriciDaniel"><img src="https://img.shields.io/badge/YouTube-@AgriciDaniel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" width="232" height="28" alt="Daniel Agrici YouTube channel @AgriciDaniel" /></a>
 
 </div>
 
@@ -126,13 +126,7 @@ Every flagship open-source skill below is **100% free and MIT-licensed** on [Dan
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AgriciDaniel/claude-ads">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/covers/claude-ads-dark.webp" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/covers/claude-ads-light.webp" />
-          <img src="./assets/covers/claude-ads-dark.webp" width="440" height="201" alt="claude-ads: open-source paid-media audit system for Claude Code covering 12 ad platforms including Google Ads and Meta Ads" />
-        </picture>
-      </a>
+      <a href="https://github.com/AgriciDaniel/claude-ads"><img src="./assets/covers/claude-ads-dark.webp" width="440" height="201" alt="claude-ads: open-source paid-media audit system for Claude Code covering 12 ad platforms including Google Ads and Meta Ads" /></a>
       <br /><br />
       <strong><a href="https://github.com/AgriciDaniel/claude-ads">claude-ads</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-ads"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-ads?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-ads GitHub stars" /></a>
       <br />
