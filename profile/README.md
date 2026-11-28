@@ -1,142 +1,291 @@
 <!--
   AI Marketing Hub Pro - organization profile README
   Renders at https://github.com/AI-Marketing-Hub
-
-  This file lives at profile/README.md in AI-Marketing-Hub/.github, so relative
-  asset paths resolve against profile/, not the repo root.
-
-  Every repository in this org except .github and classroom-assets is private,
-  so a logged-out visitor sees this README and nothing else. It is the whole
-  page. Keep it self-sufficient.
-
-  Floor claims ("230+ members", "25+ private repositories") are written as
-  floors on purpose so they stay true as the org grows. Measured 2026-08-07:
-  235 members, 26 private repositories. Star counts are live shields badges,
-  never hardcoded.
-
-  Pro Hub:  https://www.skool.com/ai-marketing-hub-pro
-  Free Hub: https://www.skool.com/ai-marketing-hub
+  Relative paths resolve from profile/ inside AI-Marketing-Hub/.github.
+  Org members floor (280+) measured 2026-11-28 (288 members).
+  Star counts are live Shields badges.
 -->
 
 <div align="center">
 
   <a href="https://www.skool.com/ai-marketing-hub-pro">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/header-light.svg" />
-      <img src="./assets/header-dark.svg" width="880" alt="AI Marketing Hub Pro - private builds for Pro members" />
-    </picture>
+    <img src="./assets/hero-cover.webp" width="960" height="375" alt="AI Marketing Hub Pro: A week of work in an afternoon. One Obsidian folder, 20 AI marketing specialists, verified Search Console proof, and built-in Google Maps GeoGrid." />
   </a>
+
+  <br />
+
+  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/Get_Home_in_Pro_Hub-FFD84D?style=for-the-badge" alt="Get Home in AI Marketing Hub Pro" /></a>
+  <a href="https://github.com/AgriciDaniel"><img src="https://img.shields.io/github/stars/AgriciDaniel?label=Open-Source%20Stars&style=for-the-badge&color=FFD700" alt="AgriciDaniel Open-Source GitHub Stars" /></a>
+  <img src="https://img.shields.io/badge/Pro%20Builders-280%2B-3B7CF5?style=for-the-badge" alt="280+ AI Marketing Hub Pro Builders" />
+  <a href="https://www.youtube.com/@AgriciDaniel"><img src="https://img.shields.io/badge/YouTube-@AgriciDaniel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Daniel Agrici YouTube channel @AgriciDaniel" /></a>
 
 </div>
 
-<p align="center">
-  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/Join-AI%20Marketing%20Hub%20Pro-6ECD4C?style=for-the-badge&logoColor=white" alt="Join AI Marketing Hub Pro" /></a>
-  <img src="https://img.shields.io/github/stars/AgriciDaniel?label=Stars%20on%20the%20open%20versions&style=for-the-badge&color=yellow" alt="Total stars across the public open-source versions" />
-</p>
+---
+
+## Most people use AI for marketing like it has amnesia.
+
+Every morning starts the same way: a blank chat window, copy-pasted brand context, a prompt buried in some Notion doc, and outputs you still have to fact-check from scratch.
+
+We built dozens of open-source skills for **Claude Code**, **OpenAI Codex**, **Antigravity**, and **Obsidian** to fix pieces of that (over **75,000 GitHub stars** and counting). Then we asked a better question: **what if the entire marketing team, every playbook, every sourced brain, and your live SEO and Maps tools lived together in one local folder on your machine?**
+
+That folder is **Home**.
 
 ---
 
-## Small room. Real builders.
+## Meet Home: your AI marketing team in one Obsidian folder
 
-This is the private workshop behind [AI Marketing Hub Pro](https://www.skool.com/ai-marketing-hub-pro).
+<div align="center">
+  <a href="https://www.skool.com/ai-marketing-hub-pro">
+    <img src="./assets/home-tour.webp" width="920" height="518" alt="Live dark-mode walkthrough of AIMH Pro Home 0.8.6 inside Obsidian: Home dashboard, Claude SEO Checklists, 20 AI Teammates, Schedule Library, Sites crawler, SEO Core Web Vitals, and Google Maps GeoGrid." />
+  </a>
+  <br />
+  <sub><em>Live walkthrough of Home 0.8.6 inside Obsidian: Home, Checklists, 20 AI Teammates, Schedule, Sites, SEO, and Maps GeoGrid. Works with Claude Code, OpenAI Codex, and Antigravity.</em></sub>
+</div>
 
-We build AI search, SEO, content, and paid-media systems that run inside Claude Code and Obsidian: skill suites, source-cited knowledge brains, and local-first apps. The open-source versions live on [Daniel's profile](https://github.com/AgriciDaniel) and have collected tens of thousands of stars. **This organization is where the members-only builds, the pre-release work, and the support live.**
+<br />
 
-**25+ private repositories. 230+ members in the organization.** If you can only see this page, you are not in yet.
+### Walk inside the 4 rooms of Home
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/home-roster.webp" width="100%" alt="All 20 AI marketing teammates inside AIMH Pro Home: SEO, Ads, Blog, Research, Security, and Verifier specialist cards" />
+      <br /><br />
+      <strong>1. Twenty specialists, not one generic bot</strong><br />
+      Arjun handles SEO. Andre audits ads across 12 platforms. Emre writes from sourced briefs. Lars checks security. Youssef verifies claims before you see them. Open any card to see their exact rules and voice.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/home-maps.webp" width="100%" alt="Built-in local Google Maps GeoGrid rank tracker and SEO dashboard inside AIMH Pro Home" />
+      <br /><br />
+      <strong>2. Live marketing tools built right into Obsidian</strong><br />
+      Street-by-street Google Maps GeoGrid, SEO rank &amp; AI-answer share tracking, full website crawls on an interactive map, client workspaces, and recurring schedules with spend caps.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/home-library.webp" width="100%" alt="AIMH Pro Home Library browser showing 198 marketing skills, 13 source-cited brains, 11 workflows, and 29 templates" />
+      <br /><br />
+      <strong>3. 198 Skills &middot; 13 Sourced Brains &middot; 2,092 Checks</strong><br />
+      Nothing to hunt down or wire together. Every skill, source-cited brain, template, and business checklist is already organized in plain Markdown inside your local vault and searchable in one click.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/home-flow.webp" width="100%" alt="Visual multi-step marketing workflow playbook map with human approval gates inside AIMH Pro Home" />
+      <br /><br />
+      <strong>4. Visual flow maps + human-in-the-loop approval</strong><br />
+      Every multi-step workflow opens as a visual map showing every branch and approval stop before your agent starts. Nothing sends, spends, or publishes until you click <strong>Accept</strong>.
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>Peek deeper: Schedule Library, Business Checklists, and how one task runs end-to-end</strong></summary>
+
+<br />
+
+> **How a job flows inside Home:**
+> `1. Ask on Home` &rarr; `2. Right specialist wakes up in Team` &rarr; `3. Reads your brand + sourced Brains` &rarr; `4. Verifier checks claims` &rarr; `5. Waits under "Needs you" for Accept / Deny / Ask`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/home-schedule.webp" width="100%" alt="AIMH Pro Home Schedule Library showing 11 multi-skill workflows and 198 schedulable marketing skills" />
+      <br /><sub><strong>Schedule Library (209 Workflows &amp; Skills)</strong> &middot; Turn any recurring audit, brief, or report into a controlled schedule with timeouts and approval stops.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/home-checklists.webp" width="100%" alt="Audited 272-point SaaS marketing and technical SEO checklist inside AIMH Pro Home" />
+      <br /><sub><strong>7 Audited Business Checklists</strong> &middot; 2,092 evidence-backed SEO, GEO, and compliance checks tracked per client project.</sub>
+    </td>
+  </tr>
+</table>
+
+</details>
 
 ---
 
-## Start free, no membership needed
+## Don't take our word for it. Run our free tools first.
 
-Everything below is MIT licensed and public. Install from inside Claude Code (1.0.33+), then restart.
+Every flagship open-source skill below is **100% free and MIT-licensed** on [Daniel Agrici's GitHub profile](https://github.com/AgriciDaniel). Install one in Claude Code today and judge the craft yourself.
 
-| Skill | What it does | Stars |
-|:------|:-------------|:-----:|
-| <a href="https://github.com/AgriciDaniel/claude-seo"><img src="./assets/covers/claude-seo.webp" width="250" alt="Claude SEO cover: a command palette over a dark panel beside a globe" /></a><br>**[claude-seo](https://github.com/AgriciDaniel/claude-seo)** | 25 sub-skills and 18 specialist agents: technical SEO, E-E-A-T, Schema.org, GEO/AEO, local, e-commerce, international | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-seo) |
-| <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="./assets/covers/claude-obsidian.webp" width="250" alt="Claude Obsidian cover: an astronaut and a crystal on a pale landscape" /></a><br>**[claude-obsidian](https://github.com/AgriciDaniel/claude-obsidian)** | Compounding wiki vault, 15 skills, multi-writer safe, LYT/PARA/Zettelkasten modes | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-obsidian?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-obsidian) |
-| <a href="https://github.com/AgriciDaniel/claude-ads"><img src="./assets/covers/claude-ads.webp" width="250" alt="Claude Ads cover: the paid-ads operating system beside a command palette" /></a><br>**[claude-ads](https://github.com/AgriciDaniel/claude-ads)** | Source-grounded audits across 12 ad platforms, deterministic scoring, capability-gated account changes | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-ads?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-ads) |
-| <a href="https://github.com/AgriciDaniel/claude-blog"><img src="./assets/covers/claude-blog.webp" width="250" alt="Claude Blog cover: stacked editor cards showing a blog scoring panel" /></a><br>**[claude-blog](https://github.com/AgriciDaniel/claude-blog)** | 30 sub-skills and a 5-gate delivery contract, dual-optimized for Google rankings and AI citations | [![Stars](https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&color=FFD700&label=)](https://github.com/AgriciDaniel/claude-blog) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AgriciDaniel/claude-seo"><img src="./assets/covers/claude-seo.webp" width="100%" alt="claude-seo: open-source Claude Code SEO and GEO/AEO audit plugin with 26 sub-skills and 19 specialist agents" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/AgriciDaniel/claude-seo">claude-seo</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-seo"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-seo GitHub stars" /></a>
+      <br />
+      26 sub-skills and 19 specialist agents covering technical SEO, E-E-A-T, Schema.org, GEO/AEO, local, ecommerce, and international search.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="./assets/covers/claude-obsidian.webp" width="100%" alt="claude-obsidian: self-organizing AI second brain plugin for Obsidian and Claude Code with 15 skills" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/AgriciDaniel/claude-obsidian">claude-obsidian</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-obsidian?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-obsidian GitHub stars" /></a>
+      <br />
+      Self-organizing AI second brain for Obsidian + Claude Code. 15 skills, multi-writer safe, LYT / PARA / Zettelkasten modes.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AgriciDaniel/claude-ads">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="./assets/covers/claude-ads-dark.webp" />
+          <source media="(prefers-color-scheme: light)" srcset="./assets/covers/claude-ads-light.webp" />
+          <img src="./assets/covers/claude-ads-dark.webp" width="100%" alt="claude-ads: open-source paid-media audit system for Claude Code covering 12 ad platforms including Google Ads and Meta Ads" />
+        </picture>
+      </a>
+      <br /><br />
+      <strong><a href="https://github.com/AgriciDaniel/claude-ads">claude-ads</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-ads"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-ads?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-ads GitHub stars" /></a>
+      <br />
+      Source-grounded paid-media audits across 12 ad platforms with deterministic scoring and capability-gated changes.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AgriciDaniel/claude-blog"><img src="./assets/covers/claude-blog.webp" width="100%" alt="claude-blog: open-source Claude Code blog production skill with 30 sub-skills and 5-gate delivery for Google and AI search" /></a>
+      <br /><br />
+      <strong><a href="https://github.com/AgriciDaniel/claude-blog">claude-blog</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-blog"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-blog GitHub stars" /></a>
+      <br />
+      30 sub-skills and a 5-gate delivery contract, dual-optimized for Google rankings and AI search citations.
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><strong>+ 6 more free public tools &amp; 2-line Claude Code install</strong></summary>
+
+<br />
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AI-Marketing-Hub/local-seo-brain"><img src="./assets/covers/local-seo-brain.webp" width="100%" alt="local-seo-brain: plain-language local SEO Obsidian brain and approval-first workflow" /></a><br />
+      <strong><a href="https://github.com/AI-Marketing-Hub/local-seo-brain">local-seo-brain</a></strong><br />
+      <sub>Plain-language local SEO guide &amp; approval-first workflow.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AI-Marketing-Hub/chatgpt-ads"><img src="./assets/covers/chatgpt-ads.webp" width="100%" alt="chatgpt-ads: sourced ChatGPT Ads knowledge vault and 12 operating skills for Codex and Claude" /></a><br />
+      <strong><a href="https://github.com/AI-Marketing-Hub/chatgpt-ads">chatgpt-ads</a></strong><br />
+      <sub>Sourced ChatGPT Ads knowledge + 12 operating skills.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/AI-Marketing-Hub/keywordia"><img src="./assets/covers/keywordia.webp" width="100%" alt="keywordia: multiplayer AI marketing and SEO quiz map game" /></a><br />
+      <strong><a href="https://github.com/AI-Marketing-Hub/keywordia">keywordia</a></strong><br />
+      <sub>Multiplayer marketing quiz game where you conquer the map.</sub>
+    </td>
+  </tr>
+</table>
+
+Also free on [@AgriciDaniel](https://github.com/AgriciDaniel): **[banana-claude](https://github.com/AgriciDaniel/banana-claude)** (Gemini Creative Director) &middot; **[compass](https://github.com/AgriciDaniel/compass)** (life OS in Obsidian) &middot; **[jev-seo](https://github.com/AgriciDaniel/jev-seo)** (one-URL live SEO audits) &middot; **[chatgpt-seo](https://github.com/AgriciDaniel/chatgpt-seo)** (SEO fix plans inside ChatGPT).
 
 ```text
 /plugin marketplace add AgriciDaniel/claude-seo
 /plugin install claude-seo@agricidaniel-claude-seo
 ```
 
-Manual and Windows installs are documented in each repo. The [free community](https://www.skool.com/ai-marketing-hub) is open to anyone and costs nothing.
+</details>
 
 ---
 
-## What Pro members get access to
+## Beyond Home: 7 standalone labs inside Pro
 
-These repositories are private. They are listed so you can judge whether the room is worth joining, not because the links will work for you yet.
+For specialized workflows outside the main workspace, Pro members also get direct access to our active private labs:
 
-### Obsidian knowledge brains
-
-Source-cited vaults, every claim dated and traceable. Built to be read by you and by your agent.
-
-| Repository | What is in it |
-|:-----------|:--------------|
-| <img src="./assets/covers/marketing-brain.webp" width="250" alt="Marketing Brain cover: a Google mark linked into a node graph" /><br>`marketing-brain` | 6-step DataForSEO pipeline into a strategy vault, ending in a full plan |
-| <img src="./assets/covers/local-seo-brain.webp" width="250" alt="Local SEO Brain cover: a brain-shaped map linking a storefront pin" /><br>`local-seo-brain` | 59 chapters and 37 prompts for ranking local businesses, with a freshness layer |
-| <img src="./assets/covers/ads-brain.webp" width="250" alt="Ads Brain cover: a radial node graph over platform logos" /><br>`ads-brain` | Paid-media operating system, source-available template |
-| <img src="./assets/covers/email-marketing.webp" width="250" alt="Email marketing cover: an inbox speech bubble and an open-rate card" /><br>`email-marketing` | Deliverability, lifecycle flows, reconciled benchmarks, 20 business-type playbooks, 349 dated sources |
-| <img src="./assets/covers/social-hub.webp" width="250" alt="Social Media Hub cover: platform logos radiating from a panel" /><br>`social-hub` | Ranking across YouTube, TikTok, Instagram, LinkedIn, X, Pinterest, Reddit, with a monthly freshness loop |
-| <img src="./assets/covers/sales-brain.webp" width="250" alt="Sales Brain cover: an evidence-gated knowledge base feeding booked revenue" /><br>`sales-brain` | Evidence-gated selling and per-vertical playbooks |
-| <img src="./assets/covers/cybersecurity-brain.webp" width="250" alt="Cybersecurity Brain cover: a line-drawn brain behind a padlock shield" /><br>`cybersecurity-brain` | Securing web pages, products, SaaS, and hosting. Defensive and advisory only |
-| <img src="./assets/covers/walt.webp" width="250" alt="Walt cover: camera and clapperboard line art under a rising arrow" /><br>`walt` | Video production brain: tool-agnostic craft, a creator style profile, a performance loop |
-| <img src="./assets/covers/website-brain.webp" width="250" alt="Website Brain cover: a site turning into a linked Obsidian graph" /><br>`website-brain` | Turns any site into a generation-ready brain via Firecrawl, with brand tokens and a quality review |
-| <img src="./assets/covers/generative-ai.webp" width="250" alt="Generative AI cover: prompt nodes fanning into text, image, code and video" /><br>`generative-ai` | The whole GoogleCloudPlatform/generative-ai repo as 686 interlinked, source-cited pages |
-| <img src="./assets/covers/Brainstein.webp" width="250" alt="Brainstein cover: a figure at a workbench beside a lattice of cubes" /><br>`Brainstein` | The generator the brains above are built with: YAML spec in, complete brain repo out |
-
-### Claude Code skill suites
-
-| Repository | What is in it |
-|:-----------|:--------------|
-| <img src="./assets/covers/aimarketinghublibrary.webp" width="250" alt="AI Marketing Hub Library cover: a dense multicoloured point cloud" /><br>`aimarketinghublibrary` | Routes a marketing goal to one workflow. 17 workflows, 576 prompts, 56 routes, a 783-note vault |
-| <img src="./assets/covers/product-page-kit.webp" width="250" alt="Product Page Kit cover: layered product page mockups" /><br>`product-page-kit` | Product page creation, optimization, and auditing |
-| **`claude-seo`** · **`claude-ads`** · **`claude-blog`** · **`claude-obsidian`** | Member mirrors of the four suites above, where release work happens first. Same covers. |
-
-### Apps and tooling
-
-| Repository | What is in it |
-|:-----------|:--------------|
-| <img src="./assets/covers/seo-os.webp" width="250" alt="SEO OS cover: a 3D office with a glowing brain chandelier" /><br>`seo-os` | Local-first SEO agency OS. A 3D office where AI specialists run audits, on your machine with your keys |
-| <img src="./assets/covers/aimh-scheduler.webp" width="250" alt="AIMH Scheduler cover: a dark scheduling cockpit with a run list" /><br>`aimh-scheduler` | Desktop scheduling cockpit: 160-template catalog, persistent firing engine, run output viewer |
-| <img src="./assets/covers/enrichard.webp" width="250" alt="Enrichard cover: a local lead research pipeline across four steps" /><br>`enrichard` | Local lead research: sourcing, website reviews, outreach drafts |
-| <img src="./assets/covers/marketing-os.webp" width="250" alt="Marketing OS cover: a dark chat workspace with a model picker" /><br>`marketing-os` | Localhost universal marketing app |
-
----
-
-## Why everything is private
-
-Three reasons, in order of how much they matter.
-
-1. **Members paid for a head start.** Release work, betas, and paid brains land here before anywhere else.
-2. **Support scales better in a small room.** Issues here get answered by the person who wrote the code.
-3. **Some of it is licensed, not open.** The brains sold as licenses stay licensed.
-
-What is genuinely reusable gets open-sourced on [Daniel's profile](https://github.com/AgriciDaniel) under MIT, and stays there.
-
----
-
-## Getting in
-
-<div align="center">
-
-**Join [AI Marketing Hub Pro](https://www.skool.com/ai-marketing-hub-pro), then post your GitHub username in the Pro Hub.**
-
-You get invited to this organization and the repositories your membership covers open up.
-
-</div>
-
-Already a member and a repo still 404s? Check your email for the invite, or ask in the Pro Hub. GitHub invites expire.
-
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/Brainstein.webp" width="100%" alt="Brainstein: YAML-to-Obsidian domain brain and cross-runtime AI skill pack generator" />
+      <br /><br />
+      <strong><code>Brainstein</code></strong><br />
+      YAML spec in, complete source-cited Obsidian brain repo and cross-runtime skill pack out.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/geo-obs.webp" width="100%" alt="geo-obs: street-by-street Google Maps GeoGrid local rank tracker inside Obsidian" />
+      <br /><br />
+      <strong><code>geo-obs</code></strong><br />
+      Street-by-street Google Maps GeoGrid rank tracker inside Obsidian using your own Google API key.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/Authormatic.webp" width="100%" alt="Authormatic: evidence-first book production system from research ledger to finished manuscript" />
+      <br /><br />
+      <strong><code>Authormatic</code></strong><br />
+      Evidence-first, profile-aware book production system from research ledger to finished manuscript.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/google-flow-brain.webp" width="100%" alt="google-flow-brain: filmmaking agent, 9 skills, and source-backed vault for Google Flow video production" />
+      <br /><br />
+      <strong><code>google-flow-brain</code></strong><br />
+      Filmmaking agent, 9 skills, and a source-backed vault for planning, prompting, and reviewing Google Flow videos.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/arbor.webp" width="100%" alt="arbor: agent-scale source control in Rust with Bonsai-style changesets, lossless Git bridge, and MCP server" />
+      <br /><br />
+      <strong><code>arbor</code></strong><br />
+      Agent-scale source control in Rust with Bonsai-style changesets, lossless Git bridge, and MCP server.
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/researchpro.webp" width="100%" alt="researchpro: local-first keyword research and website analysis console with trend charts and exports" />
+      <br /><br />
+      <strong><code>researchpro</code></strong><br />
+      Local-first keyword and website research console with trend charts, saved sessions, and clean exports.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./assets/covers/tell-me-again.webp" width="100%" alt="tell-me-again: real-time sales call second opinion using local Whisper transcripts and language cues" />
+      <br /><br />
+      <strong><code>tell-me-again</code></strong><br />
+      Live second opinion on sales calls: local Whisper transcripts, language cues, and follow-up questions.
+    </td>
+    <td width="50%" valign="middle" align="center">
+      <h3>Ready to unlock the whole workshop?</h3>
+      <p><strong>1.</strong> Join <a href="https://www.skool.com/ai-marketing-hub-pro"><strong>AI Marketing Hub Pro</strong></a> on Skool<br />
+      <strong>2.</strong> Drop your GitHub username inside<br />
+      <strong>3.</strong> Accept your org invite to open <code>home</code> + all 7 labs</p>
+      <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="./assets/btn-unlock.svg" width="260" height="48" alt="Unlock Home and 7 standalone labs in AI Marketing Hub Pro" /></a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/Pro%20Hub-skool.com-6ECD4C?style=for-the-badge&logoColor=white" alt="AI Marketing Hub Pro on Skool" /></a>
-  <a href="https://www.skool.com/ai-marketing-hub"><img src="https://img.shields.io/badge/Free%20Hub-skool.com-5865F2?style=for-the-badge&logoColor=white" alt="AI Marketing Hub, free community" /></a>
-  <a href="https://www.youtube.com/@AgriciDaniel"><img src="https://img.shields.io/badge/YouTube-@AgriciDaniel-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-  <a href="https://github.com/AgriciDaniel"><img src="https://img.shields.io/badge/Open%20Source-AgriciDaniel-181717?style=for-the-badge&logo=github&logoColor=white" alt="Daniel's open-source profile" /></a>
+  <sub>Already a member and a repo still 404s? Check your email for the GitHub org invite (invites expire), or ping us inside the Pro Hub.</sub>
+</p>
+
+<details>
+<summary><strong>FAQ: Home, supported AI tools, free plugins, and Pro org access</strong></summary>
+
+<br />
+
+<p><strong>What is AI Marketing Hub Pro?</strong><br />
+AI Marketing Hub Pro is the private builder community and software workshop run by Daniel Agrici. Members get <strong>Home</strong> (our local-first Obsidian marketing OS), 7 standalone Pro lab repositories, weekly live build calls, and direct support.</p>
+
+<p><strong>What is Home?</strong><br />
+Home is a single tested Obsidian folder on your computer containing 20 specialized AI marketing agents, 198 skills, 13 source-cited domain brains, 11 multi-step workflows, 2,092 business checklist items, and built-in SEO, Sites, Schedule, and Google Maps GeoGrid tools. Everything stays in plain Markdown files on your disk, and nothing sends, spends, or publishes without your approval.</p>
+
+<p><strong>Which AI coding tools work with Home?</strong><br />
+Home works out of the box with <strong>Obsidian</strong>, <strong>Claude Code</strong>, <strong>OpenAI Codex</strong>, and <strong>Antigravity</strong> using your own API keys and local machine.</p>
+
+<p><strong>Are any AI Marketing Hub tools free and open source?</strong><br />
+Yes. Flagship plugins including <code>claude-seo</code>, <code>claude-obsidian</code>, <code>claude-ads</code>, and <code>claude-blog</code> on <a href="https://github.com/AgriciDaniel">@AgriciDaniel</a> plus <code>local-seo-brain</code>, <code>chatgpt-ads</code>, and <code>keywordia</code> in this organization are public and MIT-licensed.</p>
+
+<p><strong>How do Pro members unlock the private repositories?</strong><br />
+Join <a href="https://www.skool.com/ai-marketing-hub-pro">AI Marketing Hub Pro on Skool</a>, share your GitHub username in the onboarding thread, and accept the GitHub organization invitation sent to your email.</p>
+
+</details>
+
+---
+
+<h2 align="center">Connect</h2>
+
+<p align="center">
+  <a href="https://agricidaniel.com"><img src="./assets/btn-website.svg" width="134" height="46" alt="Website: agricidaniel.com" /></a>&nbsp;
+  <a href="https://linkedin.com/in/daniel-agrici"><img src="./assets/btn-linkedin.svg" width="138" height="46" alt="LinkedIn: Daniel Agrici" /></a>&nbsp;
+  <a href="https://www.youtube.com/@AgriciDaniel"><img src="./assets/btn-youtube.svg" width="138" height="46" alt="YouTube: @AgriciDaniel" /></a>&nbsp;
+  <a href="https://github.com/AgriciDaniel"><img src="./assets/btn-github.svg" width="126" height="46" alt="GitHub: AgriciDaniel open-source repositories" /></a>&nbsp;
+  <a href="https://www.skool.com/ai-marketing-hub"><img src="./assets/btn-hub.svg" width="206" height="46" alt="AI Marketing Hub free community" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="./assets/btn-pro.svg" width="178" height="50" alt="Join AI Marketing Hub Pro" /></a>
 </p>
