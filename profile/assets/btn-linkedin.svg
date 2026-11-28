@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 46" width="138" height="46" role="img" aria-label="LinkedIn">
-  <rect x="2" y="2" width="134" height="42" rx="12" fill="#161A24" stroke="#FFFFFF" stroke-width="2.2"/>
-  <rect x="0.75" y="0.75" width="136.5" height="44.5" rx="13.2" fill="none" stroke="#161A24" stroke-opacity="0.35" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 46" width="146" height="46" role="img" aria-label="LinkedIn">
+  <rect x="2" y="2" width="142" height="42" rx="12" fill="#161A24" stroke="#FFFFFF" stroke-width="2.2"/>
+  <rect x="0.75" y="0.75" width="144.5" height="44.5" rx="13.2" fill="none" stroke="#161A24" stroke-opacity="0.35" stroke-width="1"/>
   <g transform="translate(15, 11.5)">
       <rect x="0" y="0" width="23" height="23" rx="5" fill="#0A66C2"/>
       <circle cx="6.7" cy="6.8" r="1.65" fill="#FFFFFF"/>

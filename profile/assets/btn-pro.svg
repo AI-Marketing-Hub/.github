@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 50" width="178" height="50" role="img" aria-label="Join Pro">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 50" width="192" height="50" role="img" aria-label="Join Pro">
   <defs>
     <linearGradient id="pro_y" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFE066"/>
       <stop offset="100%" stop-color="#FFD033"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="174" height="46" rx="13" fill="url(#pro_y)" stroke="#FFFFFF" stroke-width="2.4"/>
-  <rect x="0.75" y="0.75" width="176.5" height="48.5" rx="14.2" fill="none" stroke="#111111" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="2" y="2" width="188" height="46" rx="13" fill="url(#pro_y)" stroke="#FFFFFF" stroke-width="2.4"/>
+  <rect x="0.75" y="0.75" width="190.5" height="48.5" rx="14.2" fill="none" stroke="#111111" stroke-opacity="0.22" stroke-width="1"/>
   <!-- Dark mini AIMH badge -->
   <rect x="13" y="11.0" width="32" height="28" rx="7" fill="#161A24"/>
   <g transform="translate(18.5, 16.5)">
@@ -15,5 +15,5 @@
     <rect x="15" y="0" width="5.5" height="17" rx="1.8" fill="#7ED957"/>
   </g>
   <text x="58" y="30.8" font-family="system-ui,-apple-system,Segoe UI,Inter,sans-serif" font-size="16.5" font-weight="800" letter-spacing="-0.25" fill="#111111">Join Pro</text>
-  <path d="M 154 19.5 L 160.5 25.0 L 154 30.5" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 168 19.5 L 174.5 25.0 L 168 30.5" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

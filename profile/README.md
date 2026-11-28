@@ -50,13 +50,13 @@ That folder is **Home**.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/home-roster.webp" width="100%" alt="All 20 AI marketing teammates inside AIMH Pro Home: SEO, Ads, Blog, Research, Security, and Verifier specialist cards" />
+      <img src="./assets/home-roster.webp" width="440" height="275" alt="All 20 AI marketing teammates inside AIMH Pro Home: SEO, Ads, Blog, Research, Security, and Verifier specialist cards" />
       <br /><br />
       <strong>1. Twenty specialists, not one generic bot</strong><br />
       Arjun handles SEO. Andre audits ads across 12 platforms. Emre writes from sourced briefs. Lars checks security. Youssef verifies claims before you see them. Open any card to see their exact rules and voice.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/home-maps.webp" width="100%" alt="Built-in local Google Maps GeoGrid rank tracker and SEO dashboard inside AIMH Pro Home" />
+      <img src="./assets/home-maps.webp" width="440" height="275" alt="Built-in local Google Maps GeoGrid rank tracker and SEO dashboard inside AIMH Pro Home" />
       <br /><br />
       <strong>2. Live marketing tools built right into Obsidian</strong><br />
       Street-by-street Google Maps GeoGrid, SEO rank &amp; AI-answer share tracking, full website crawls on an interactive map, client workspaces, and recurring schedules with spend caps.
@@ -64,13 +64,13 @@ That folder is **Home**.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/home-library.webp" width="100%" alt="AIMH Pro Home Library browser showing 198 marketing skills, 13 source-cited brains, 11 workflows, and 29 templates" />
+      <img src="./assets/home-library.webp" width="440" height="275" alt="AIMH Pro Home Library browser showing 198 marketing skills, 13 source-cited brains, 11 workflows, and 29 templates" />
       <br /><br />
       <strong>3. 198 Skills &middot; 13 Sourced Brains &middot; 2,092 Checks</strong><br />
       Nothing to hunt down or wire together. Every skill, source-cited brain, template, and business checklist is already organized in plain Markdown inside your local vault and searchable in one click.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/home-flow.webp" width="100%" alt="Visual multi-step marketing workflow playbook map with human approval gates inside AIMH Pro Home" />
+      <img src="./assets/home-flow.webp" width="440" height="296" alt="Visual multi-step marketing workflow playbook map with human approval gates inside AIMH Pro Home" />
       <br /><br />
       <strong>4. Visual flow maps + human-in-the-loop approval</strong><br />
       Every multi-step workflow opens as a visual map showing every branch and approval stop before your agent starts. Nothing sends, spends, or publishes until you click <strong>Accept</strong>.
@@ -89,11 +89,11 @@ That folder is **Home**.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/home-schedule.webp" width="100%" alt="AIMH Pro Home Schedule Library showing 11 multi-skill workflows and 198 schedulable marketing skills" />
+      <img src="./assets/home-schedule.webp" width="440" height="248" alt="AIMH Pro Home Schedule Library showing 11 multi-skill workflows and 198 schedulable marketing skills" />
       <br /><sub><strong>Schedule Library (209 Workflows &amp; Skills)</strong> &middot; Turn any recurring audit, brief, or report into a controlled schedule with timeouts and approval stops.</sub>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/home-checklists.webp" width="100%" alt="Audited 272-point SaaS marketing and technical SEO checklist inside AIMH Pro Home" />
+      <img src="./assets/home-checklists.webp" width="440" height="248" alt="Audited 272-point SaaS marketing and technical SEO checklist inside AIMH Pro Home" />
       <br /><sub><strong>7 Audited Business Checklists</strong> &middot; 2,092 evidence-backed SEO, GEO, and compliance checks tracked per client project.</sub>
     </td>
   </tr>
@@ -110,14 +110,14 @@ Every flagship open-source skill below is **100% free and MIT-licensed** on [Dan
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AgriciDaniel/claude-seo"><img src="./assets/covers/claude-seo.webp" width="100%" alt="claude-seo: open-source Claude Code SEO and GEO/AEO audit plugin with 26 sub-skills and 19 specialist agents" /></a>
+      <a href="https://github.com/AgriciDaniel/claude-seo"><img src="./assets/covers/claude-seo.webp" width="440" height="154" alt="claude-seo: open-source Claude Code SEO and GEO/AEO audit plugin with 26 sub-skills and 19 specialist agents" /></a>
       <br /><br />
       <strong><a href="https://github.com/AgriciDaniel/claude-seo">claude-seo</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-seo"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-seo?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-seo GitHub stars" /></a>
       <br />
       26 sub-skills and 19 specialist agents covering technical SEO, E-E-A-T, Schema.org, GEO/AEO, local, ecommerce, and international search.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="./assets/covers/claude-obsidian.webp" width="100%" alt="claude-obsidian: self-organizing AI second brain plugin for Obsidian and Claude Code with 15 skills" /></a>
+      <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="./assets/covers/claude-obsidian.webp" width="440" height="154" alt="claude-obsidian: self-organizing AI second brain plugin for Obsidian and Claude Code with 15 skills" /></a>
       <br /><br />
       <strong><a href="https://github.com/AgriciDaniel/claude-obsidian">claude-obsidian</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-obsidian"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-obsidian?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-obsidian GitHub stars" /></a>
       <br />
@@ -130,7 +130,7 @@ Every flagship open-source skill below is **100% free and MIT-licensed** on [Dan
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/covers/claude-ads-dark.webp" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/covers/claude-ads-light.webp" />
-          <img src="./assets/covers/claude-ads-dark.webp" width="100%" alt="claude-ads: open-source paid-media audit system for Claude Code covering 12 ad platforms including Google Ads and Meta Ads" />
+          <img src="./assets/covers/claude-ads-dark.webp" width="440" height="201" alt="claude-ads: open-source paid-media audit system for Claude Code covering 12 ad platforms including Google Ads and Meta Ads" />
         </picture>
       </a>
       <br /><br />
@@ -139,7 +139,7 @@ Every flagship open-source skill below is **100% free and MIT-licensed** on [Dan
       Source-grounded paid-media audits across 12 ad platforms with deterministic scoring and capability-gated changes.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AgriciDaniel/claude-blog"><img src="./assets/covers/claude-blog.webp" width="100%" alt="claude-blog: open-source Claude Code blog production skill with 30 sub-skills and 5-gate delivery for Google and AI search" /></a>
+      <a href="https://github.com/AgriciDaniel/claude-blog"><img src="./assets/covers/claude-blog.webp" width="440" height="154" alt="claude-blog: open-source Claude Code blog production skill with 30 sub-skills and 5-gate delivery for Google and AI search" /></a>
       <br /><br />
       <strong><a href="https://github.com/AgriciDaniel/claude-blog">claude-blog</a></strong> &nbsp; <a href="https://github.com/AgriciDaniel/claude-blog"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat-square&color=FFD700&label=stars" align="absmiddle" alt="claude-blog GitHub stars" /></a>
       <br />
@@ -156,17 +156,17 @@ Every flagship open-source skill below is **100% free and MIT-licensed** on [Dan
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://github.com/AI-Marketing-Hub/local-seo-brain"><img src="./assets/covers/local-seo-brain.webp" width="100%" alt="local-seo-brain: plain-language local SEO Obsidian brain and approval-first workflow" /></a><br />
+      <a href="https://github.com/AI-Marketing-Hub/local-seo-brain"><img src="./assets/covers/local-seo-brain.webp" width="290" height="145" alt="local-seo-brain: plain-language local SEO Obsidian brain and approval-first workflow" /></a><br />
       <strong><a href="https://github.com/AI-Marketing-Hub/local-seo-brain">local-seo-brain</a></strong><br />
       <sub>Plain-language local SEO guide &amp; approval-first workflow.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/AI-Marketing-Hub/chatgpt-ads"><img src="./assets/covers/chatgpt-ads.webp" width="100%" alt="chatgpt-ads: sourced ChatGPT Ads knowledge vault and 12 operating skills for Codex and Claude" /></a><br />
+      <a href="https://github.com/AI-Marketing-Hub/chatgpt-ads"><img src="./assets/covers/chatgpt-ads.webp" width="290" height="145" alt="chatgpt-ads: sourced ChatGPT Ads knowledge vault and 12 operating skills for Codex and Claude" /></a><br />
       <strong><a href="https://github.com/AI-Marketing-Hub/chatgpt-ads">chatgpt-ads</a></strong><br />
       <sub>Sourced ChatGPT Ads knowledge + 12 operating skills.</sub>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/AI-Marketing-Hub/keywordia"><img src="./assets/covers/keywordia.webp" width="100%" alt="keywordia: multiplayer AI marketing and SEO quiz map game" /></a><br />
+      <a href="https://github.com/AI-Marketing-Hub/keywordia"><img src="./assets/covers/keywordia.webp" width="290" height="145" alt="keywordia: multiplayer AI marketing and SEO quiz map game" /></a><br />
       <strong><a href="https://github.com/AI-Marketing-Hub/keywordia">keywordia</a></strong><br />
       <sub>Multiplayer marketing quiz game where you conquer the map.</sub>
     </td>
@@ -191,13 +191,13 @@ For specialized workflows outside the main workspace, Pro members also get direc
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/covers/Brainstein.webp" width="100%" alt="Brainstein: YAML-to-Obsidian domain brain and cross-runtime AI skill pack generator" />
+      <img src="./assets/covers/Brainstein.webp" width="440" height="154" alt="Brainstein: YAML-to-Obsidian domain brain and cross-runtime AI skill pack generator" />
       <br /><br />
       <strong><code>Brainstein</code></strong><br />
       YAML spec in, complete source-cited Obsidian brain repo and cross-runtime skill pack out.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/covers/geo-obs.webp" width="100%" alt="geo-obs: street-by-street Google Maps GeoGrid local rank tracker inside Obsidian" />
+      <img src="./assets/covers/geo-obs.webp" width="440" height="220" alt="geo-obs: street-by-street Google Maps GeoGrid local rank tracker inside Obsidian" />
       <br /><br />
       <strong><code>geo-obs</code></strong><br />
       Street-by-street Google Maps GeoGrid rank tracker inside Obsidian using your own Google API key.
@@ -205,13 +205,13 @@ For specialized workflows outside the main workspace, Pro members also get direc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/covers/Authormatic.webp" width="100%" alt="Authormatic: evidence-first book production system from research ledger to finished manuscript" />
+      <img src="./assets/covers/Authormatic.webp" width="440" height="201" alt="Authormatic: evidence-first book production system from research ledger to finished manuscript" />
       <br /><br />
       <strong><code>Authormatic</code></strong><br />
       Evidence-first, profile-aware book production system from research ledger to finished manuscript.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/covers/google-flow-brain.webp" width="100%" alt="google-flow-brain: filmmaking agent, 9 skills, and source-backed vault for Google Flow video production" />
+      <img src="./assets/covers/google-flow-brain.webp" width="440" height="220" alt="google-flow-brain: filmmaking agent, 9 skills, and source-backed vault for Google Flow video production" />
       <br /><br />
       <strong><code>google-flow-brain</code></strong><br />
       Filmmaking agent, 9 skills, and a source-backed vault for planning, prompting, and reviewing Google Flow videos.
@@ -219,13 +219,13 @@ For specialized workflows outside the main workspace, Pro members also get direc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/covers/arbor.webp" width="100%" alt="arbor: agent-scale source control in Rust with Bonsai-style changesets, lossless Git bridge, and MCP server" />
+      <img src="./assets/covers/arbor.webp" width="440" height="157" alt="arbor: agent-scale source control in Rust with Bonsai-style changesets, lossless Git bridge, and MCP server" />
       <br /><br />
       <strong><code>arbor</code></strong><br />
       Agent-scale source control in Rust with Bonsai-style changesets, lossless Git bridge, and MCP server.
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/covers/researchpro.webp" width="100%" alt="researchpro: local-first keyword research and website analysis console with trend charts and exports" />
+      <img src="./assets/covers/researchpro.webp" width="440" height="220" alt="researchpro: local-first keyword research and website analysis console with trend charts and exports" />
       <br /><br />
       <strong><code>researchpro</code></strong><br />
       Local-first keyword and website research console with trend charts, saved sessions, and clean exports.
@@ -233,7 +233,7 @@ For specialized workflows outside the main workspace, Pro members also get direc
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="./assets/covers/tell-me-again.webp" width="100%" alt="tell-me-again: real-time sales call second opinion using local Whisper transcripts and language cues" />
+      <img src="./assets/covers/tell-me-again.webp" width="440" height="220" alt="tell-me-again: real-time sales call second opinion using local Whisper transcripts and language cues" />
       <br /><br />
       <strong><code>tell-me-again</code></strong><br />
       Live second opinion on sales calls: local Whisper transcripts, language cues, and follow-up questions.
@@ -243,7 +243,7 @@ For specialized workflows outside the main workspace, Pro members also get direc
       <p><strong>1.</strong> Join <a href="https://www.skool.com/ai-marketing-hub-pro"><strong>AI Marketing Hub Pro</strong></a> on Skool<br />
       <strong>2.</strong> Drop your GitHub username inside<br />
       <strong>3.</strong> Accept your org invite to open <code>home</code> + all 7 labs</p>
-      <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="./assets/btn-unlock.svg" width="260" height="48" alt="Unlock Home and 7 standalone labs in AI Marketing Hub Pro" /></a>
+      <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="./assets/btn-unlock.svg" width="296" height="48" alt="Unlock Home and 7 standalone labs in AI Marketing Hub Pro" /></a>
     </td>
   </tr>
 </table>
@@ -279,13 +279,13 @@ Join <a href="https://www.skool.com/ai-marketing-hub-pro">AI Marketing Hub Pro o
 <h2 align="center">Connect</h2>
 
 <p align="center">
-  <a href="https://agricidaniel.com"><img src="./assets/btn-website.svg" width="134" height="46" alt="Website: agricidaniel.com" /></a>&nbsp;
-  <a href="https://linkedin.com/in/daniel-agrici"><img src="./assets/btn-linkedin.svg" width="138" height="46" alt="LinkedIn: Daniel Agrici" /></a>&nbsp;
-  <a href="https://www.youtube.com/@AgriciDaniel"><img src="./assets/btn-youtube.svg" width="138" height="46" alt="YouTube: @AgriciDaniel" /></a>&nbsp;
-  <a href="https://github.com/AgriciDaniel"><img src="./assets/btn-github.svg" width="126" height="46" alt="GitHub: AgriciDaniel open-source repositories" /></a>&nbsp;
-  <a href="https://www.skool.com/ai-marketing-hub"><img src="./assets/btn-hub.svg" width="206" height="46" alt="AI Marketing Hub free community" /></a>
+  <a href="https://agricidaniel.com"><img src="./assets/btn-website.svg" width="142" height="46" alt="Website: agricidaniel.com" /></a>&nbsp;
+  <a href="https://linkedin.com/in/daniel-agrici"><img src="./assets/btn-linkedin.svg" width="146" height="46" alt="LinkedIn: Daniel Agrici" /></a>&nbsp;
+  <a href="https://www.youtube.com/@AgriciDaniel"><img src="./assets/btn-youtube.svg" width="146" height="46" alt="YouTube: @AgriciDaniel" /></a>&nbsp;
+  <a href="https://github.com/AgriciDaniel"><img src="./assets/btn-github.svg" width="134" height="46" alt="GitHub: AgriciDaniel open-source repositories" /></a>&nbsp;
+  <a href="https://www.skool.com/ai-marketing-hub"><img src="./assets/btn-hub.svg" width="224" height="46" alt="AI Marketing Hub free community" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="./assets/btn-pro.svg" width="178" height="50" alt="Join AI Marketing Hub Pro" /></a>
+  <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="./assets/btn-pro.svg" width="192" height="50" alt="Join AI Marketing Hub Pro" /></a>
 </p>

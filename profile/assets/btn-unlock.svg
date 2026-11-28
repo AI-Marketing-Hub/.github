@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 48" width="260" height="48" role="img" aria-label="Unlock Home + 7 Labs">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 296 48" width="296" height="48" role="img" aria-label="Unlock Home + 7 Labs">
   <defs>
     <linearGradient id="pro_y" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#FFE066"/>
       <stop offset="100%" stop-color="#FFD033"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="256" height="44" rx="13" fill="url(#pro_y)" stroke="#FFFFFF" stroke-width="2.4"/>
-  <rect x="0.75" y="0.75" width="258.5" height="46.5" rx="14.2" fill="none" stroke="#111111" stroke-opacity="0.22" stroke-width="1"/>
+  <rect x="2" y="2" width="292" height="44" rx="13" fill="url(#pro_y)" stroke="#FFFFFF" stroke-width="2.4"/>
+  <rect x="0.75" y="0.75" width="294.5" height="46.5" rx="14.2" fill="none" stroke="#111111" stroke-opacity="0.22" stroke-width="1"/>
   <!-- Dark mini AIMH badge -->
   <rect x="13" y="10.0" width="32" height="28" rx="7" fill="#161A24"/>
   <g transform="translate(18.5, 15.5)">
@@ -15,5 +15,5 @@
     <rect x="15" y="0" width="5.5" height="17" rx="1.8" fill="#7ED957"/>
   </g>
   <text x="56" y="29.8" font-family="system-ui,-apple-system,Segoe UI,Inter,sans-serif" font-size="16.5" font-weight="800" letter-spacing="-0.25" fill="#111111">Unlock Home + 7 Labs</text>
-  <path d="M 236 18.5 L 242.5 24.0 L 236 29.5" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 272 18.5 L 278.5 24.0 L 272 29.5" fill="none" stroke="#111111" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

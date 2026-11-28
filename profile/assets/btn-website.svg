@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 46" width="134" height="46" role="img" aria-label="Website">
-  <rect x="2" y="2" width="130" height="42" rx="12" fill="#161A24" stroke="#FFFFFF" stroke-width="2.2"/>
-  <rect x="0.75" y="0.75" width="132.5" height="44.5" rx="13.2" fill="none" stroke="#161A24" stroke-opacity="0.35" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 142 46" width="142" height="46" role="img" aria-label="Website">
+  <rect x="2" y="2" width="138" height="42" rx="12" fill="#161A24" stroke="#FFFFFF" stroke-width="2.2"/>
+  <rect x="0.75" y="0.75" width="140.5" height="44.5" rx="13.2" fill="none" stroke="#161A24" stroke-opacity="0.35" stroke-width="1"/>
   <g transform="translate(16, 12)">
       <circle cx="11" cy="11" r="9.5" fill="none" stroke="#38BDF8" stroke-width="2"/>
       <ellipse cx="11" cy="11" rx="4.5" ry="9.5" fill="none" stroke="#38BDF8" stroke-width="1.8"/>

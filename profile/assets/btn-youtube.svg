@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 138 46" width="138" height="46" role="img" aria-label="YouTube">
-  <rect x="2" y="2" width="134" height="42" rx="12" fill="#161A24" stroke="#FFFFFF" stroke-width="2.2"/>
-  <rect x="0.75" y="0.75" width="136.5" height="44.5" rx="13.2" fill="none" stroke="#161A24" stroke-opacity="0.35" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 146 46" width="146" height="46" role="img" aria-label="YouTube">
+  <rect x="2" y="2" width="142" height="42" rx="12" fill="#161A24" stroke="#FFFFFF" stroke-width="2.2"/>
+  <rect x="0.75" y="0.75" width="144.5" height="44.5" rx="13.2" fill="none" stroke="#161A24" stroke-opacity="0.35" stroke-width="1"/>
   <g transform="translate(14, 13.5)">
       <rect x="0" y="0" width="26" height="19" rx="5.5" fill="#FF2E2E"/>
       <polygon points="10.5,5.5 10.5,13.5 17.5,9.5" fill="#FFFFFF"/>
